@@ -1,7 +1,7 @@
 Yapay Zekânın Eğitimdeki Rolü
 Öğrenci: Elif Yılmaz
 
-Yapay zekâ, son yıllarda hayatımızın hemen her alanına giren ve hızla gelişen bir teknolojidir. Sağlıktan ulaşıma, bankacılıktan tarıma kadar pek çok sektörde kullanılan bu teknoloji, eğitim alanında da köklü değişikliklerin habercisi olmaktadır. Bu ödevde yapay zekânın eğitimdeki rolünü, sağladığı fırsatları ve beraberinde getirdiği sorunları ele alacağım. Amacım, bu teknolojinin öğrenciler ve öğretmenler için ne anlama geldiğini açık bir şekilde ortaya koymaktır.
+Yapay zekâ, son yıllarda hayatımızın hemen her alanına giren ve hızla gelişen bir teknolojidir. Sağlıktan ulaşıma, bankacılıktan tarıma kadar pek çok sektörde kullanılan bu teknoloji, eğitim alanında da köklü değişikliklerin habercisi olmaktadır. Bu ödevde yapay zekânın eğitimdeki rolünü, sağladığı fırsatları ve beraberinde getirdiği sorunları ele alacağım. Amacım, bu teknolojinin öğrenciler ve öğretmenler için ne anlama geldiğini açık bir şekilde ortaya koymaktır. 
 
 Yapay zekânın eğitime en önemli katkısı kişiselleştirilmiş öğrenmedir. Geleneksel sınıflarda öğretmen, otuz kişilik bir gruba aynı hızda ders anlatmak zorunda kalır. Akıllı öğrenme platformları ise her öğrencinin cevaplarını analiz ederek eksik konuları belirler. Sistem, zorlanan öğrenciye ek alıştırmalar sunarken konuyu kavrayan öğrenciyi bir sonraki aşamaya geçirir. Böylece her birey kendi öğrenme hızına uygun bir yol izleyebilir.
 
